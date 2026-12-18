@@ -1,0 +1,364 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WORLD PULSE — միջազգային նորություններ, իրադարձություններ և վերլուծություններ։">
+    <title>WORLD PULSE | Համաշխարհային նորություններ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-content">
+            <span id="currentDate">ՀԱՄԱՇԽԱՐՀԱՅԻՆ ՆՈՐՈՒԹՅՈՒՆՆԵՐ</span>
+            <div class="top-right">
+                <span>Եղե՛ք տեղեկացված, եղե՛ք կապի մեջ։</span>
+                <a href="#newsletter">Բաժանորդագրվել ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-inner">
+
+            <a href="#" class="logo">
+                WORLD<span>PULSE</span><i>.</i>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Բացել ցանկը">☰</button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#" class="nav-link active" data-category="All">Գլխավոր</a>
+                <a href="#latest" class="nav-link" data-category="World">Աշխարհ</a>
+                <a href="#latest" class="nav-link" data-category="Politics">Քաղաքականություն</a>
+                <a href="#latest" class="nav-link" data-category="Business">Բիզնես</a>
+                <a href="#latest" class="nav-link" data-category="Technology">Տեխնոլոգիա</a>
+                <a href="#latest" class="nav-link" data-category="Sports">Սպորտ</a>
+                <a href="#latest" class="nav-link" data-category="Science">Գիտություն</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="searchToggle" aria-label="Որոնում">⌕</button>
+                <a href="#newsletter" class="subscribe-btn">Բաժանորդագրվել ↗</a>
+            </div>
+        </div>
+
+        <div class="search-panel" id="searchPanel">
+            <input type="text" id="searchInput" placeholder="Որոնել նորություններ...">
+            <button id="searchButton">Որոնել</button>
+        </div>
+    </header>
+
+    <div class="breaking">
+        <div class="container breaking-inner">
+            <span class="breaking-label">ՇՏԱՊ ՆՈՐՈՒԹՅՈՒՆ</span>
+            <div class="breaking-text">
+                <span>Հետևե՛ք աշխարհի վերջին նորություններին և կարևոր իրադարձություններին։</span>
+            </div>
+            <span class="live-dot"></span>
+            <span class="live-text">ՈՒՂԻՂ</span>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ԳԼԽԱՎՈՐ ՆՅՈՒԹ -->
+        <section class="hero container">
+
+            <div class="hero-main">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1400"
+                     alt="Ժամանակակից քաղաք">
+
+                <div class="hero-overlay">
+                    <span class="category-tag">ԱՇԽԱՐՀ • ՀԱՏՈՒԿ ՀԱՂՈՐԴԱԳՐՈՒԹՅՈՒՆ</span>
+
+                    <h1>Աշխարհը փոխվում է։ Եղե՛ք տեղեկացված յուրաքանչյուր իրադարձության մասին։</h1>
+
+                    <p>
+                        Բացահայտե՛ք պատմությունները, գաղափարներն ու իրադարձությունները,
+                        որոնք ձևավորում են մեր աշխարհը։
+                    </p>
+
+                    <a href="#latest" class="read-btn">Դիտել վերջին նորությունները ↗</a>
+                </div>
+            </div>
+
+            <aside class="hero-side">
+
+                <div class="side-heading">
+                    <h2>Խմբագրի ընտրանին</h2>
+                    <span>01 — 03</span>
+                </div>
+
+                <article class="editor-card">
+                    <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=600" alt="Համաշխարհային տնտեսություն">
+                    <div>
+                        <span class="small-category">ԲԻԶՆԵՍ</span>
+                        <h3>Համաշխարհային շուկաները և տնտեսության ապագան</h3>
+                        <p>5 րոպե ընթերցում</p>
+                    </div>
+                </article>
+
+                <article class="editor-card">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Տեխնոլոգիաներ">
+                    <div>
+                        <span class="small-category">ՏԵԽՆՈԼՈԳԻԱ</span>
+                        <h3>Ինչպե՞ս են նոր տեխնոլոգիաները փոխում մեր կյանքը</h3>
+                        <p>4 րոպե ընթերցում</p>
+                    </div>
+                </article>
+
+                <article class="editor-card">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600" alt="Բնություն">
+                    <div>
+                        <span class="small-category">ՇՐՋԱԿԱ ՄԻՋԱՎԱՅՐ</span>
+                        <h3>Մեր մոլորակի ապագան․ համաշխարհային հայացք</h3>
+                        <p>7 րոպե ընթերցում</p>
+                    </div>
+                </article>
+
+            </aside>
+        </section>
+
+        <!-- ՎԵՐՋԻՆ ՆՈՐՈՒԹՅՈՒՆՆԵՐ -->
+        <section class="latest-section container" id="latest">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">ԻՆՉ Է ԿԱՏԱՐՎՈՒՄ ԱՇԽԱՐՀՈՒՄ</span>
+                    <h2>Վերջին <span>նորությունները։</span></h2>
+                    <p>Կարևոր իրադարձություններ աշխարհի բոլոր անկյուններից։</p>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="All">Բոլորը</button>
+                    <button class="filter-btn" data-filter="World">Աշխարհ</button>
+                    <button class="filter-btn" data-filter="Politics">Քաղաքականություն</button>
+                    <button class="filter-btn" data-filter="Technology">Տեխնոլոգիա</button>
+                    <button class="filter-btn" data-filter="Business">Բիզնես</button>
+                    <button class="filter-btn" data-filter="Sports">Սպորտ</button>
+                    <button class="filter-btn" data-filter="Science">Գիտություն</button>
+                </div>
+            </div>
+
+            <div class="news-grid" id="newsGrid">
+
+                <article class="news-card" data-category="World">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800" alt="Քաղաք">
+                        <span class="image-category">ԱՇԽԱՐՀ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">18 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 6 ՐՈՊԵ</div>
+                        <h3>Աշխարհի քաղաքները կառուցում են ապագայի նոր տեսլական</h3>
+                        <p>Ինչպես են խոշոր քաղաքները զարգացնում ենթակառուցվածքները և ստեղծում նոր հնարավորություններ։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="Technology">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800" alt="Ռոբոտ">
+                        <span class="image-category">ՏԵԽՆՈԼՈԳԻԱ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">17 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 5 ՐՈՊԵ</div>
+                        <h3>Արհեստական բանականության նոր սերունդը</h3>
+                        <p>Նորարարությունները նոր հնարավորություններ են ստեղծում գիտության, կրթության և առօրյա կյանքում։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="Business">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Բիզնես">
+                        <span class="image-category">ԲԻԶՆԵՍ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">16 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 4 ՐՈՊԵ</div>
+                        <h3>Համաշխարհային բիզնեսի միտումները, որոնք ձևավորում են վաղվա օրը</h3>
+                        <p>Ամենակարևոր զարգացումները, որոնք ազդում են ընկերությունների և միջազգային շուկաների վրա։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="Politics">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800" alt="Քաղաքականություն">
+                        <span class="image-category">ՔԱՂԱՔԱԿԱՆՈՒԹՅՈՒՆ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">15 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 8 ՐՈՊԵ</div>
+                        <h3>Միջազգային համագործակցությունը փոփոխվող աշխարհում</h3>
+                        <p>Դիվանագիտական հարաբերություններն ու կարևոր քննարկումները միջազգային ասպարեզում։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="Science">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800" alt="Գիտություն">
+                        <span class="image-category">ԳԻՏՈՒԹՅՈՒՆ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">14 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 7 ՐՈՊԵ</div>
+                        <h3>Գիտական բացահայտումներ, որոնք նոր հորիզոններ են բացում</h3>
+                        <p>Գիտնականները շարունակում են ուսումնասիրել մեր մոլորակի և տիեզերքի գաղտնիքները։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="Sports">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800" alt="Սպորտ">
+                        <span class="image-category">ՍՊՈՐՏ</span>
+                    </div>
+                    <div class="news-info">
+                        <div class="news-meta">13 ԴԵԿՏԵՄԲԵՐԻ, 2026 · 5 ՐՈՊԵ</div>
+                        <h3>Սպորտը միավորում է աշխարհի տարբեր ժողովուրդներին</h3>
+                        <p>Միջազգային մրցումները շարունակում են ոգեշնչել միլիոնավոր մարդկանց ամբողջ աշխարհում։</p>
+                        <div class="card-footer">
+                            <a href="#" class="read-more">Կարդալ ավելին ↗</a>
+                            <button class="save-btn" aria-label="Պահպանել">♡</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults">Նորություններ չեն գտնվել։ Փորձեք այլ որոնում։</p>
+
+            <button class="load-more" id="loadMore">Դիտել ավելին ↓</button>
+
+        </section>
+
+        <!-- ՀԱՏՈՒԿ ԲԱԺԻՆ -->
+        <section class="feature-section">
+            <div class="container feature-inner">
+
+                <div class="feature-image">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000" alt="Գեղեցիկ բնություն">
+                </div>
+
+                <div class="feature-content">
+                    <span class="eyebrow">ՆՈՐՈՒԹՅՈՒՆՆԵՐԻՑ ԱՅՆ ԿՈՂՄ</span>
+
+                    <h2>Մեր աշխարհը հասկանալը սկսվում է ճիշտ տեղեկատվությունից։</h2>
+
+                    <p>
+                        Նորությունները պարզապես վերնագրեր չեն։
+                        Դրանք մարդկանց, գաղափարների, բացահայտումների և
+                        պատմությունների մասին են, որոնք միավորում են մեզ։
+                    </p>
+
+                    <a href="#latest" class="dark-btn">Բացահայտել ավելին ↗</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ԲԱԺԱՆՈՐԴԱԳՐՈՒԹՅՈՒՆ -->
+        <section class="newsletter container" id="newsletter">
+
+            <div class="newsletter-content">
+                <span class="eyebrow">ԱՇԽԱՐՀԸ՝ ՁԵՐ ԷԼ․ ՓՈՍՏՈՒՄ</span>
+
+                <h2>Եղե՛ք տեղեկացված։<br><span>Ամեն օր։</span></h2>
+
+                <p>
+                    Ստացե՛ք աշխարհի ամենակարևոր նորությունները
+                    անմիջապես ձեր էլեկտրոնային փոստին։
+                </p>
+            </div>
+
+            <form id="newsletterForm" class="newsletter-form">
+
+                <label for="email">Ձեր էլեկտրոնային հասցեն</label>
+
+                <div class="email-field">
+                    <input type="email" id="email" placeholder="Մուտքագրեք ձեր էլ․ հասցեն" required>
+                    <button type="submit">Բաժանորդագրվել ↗</button>
+                </div>
+
+                <small id="formMessage">
+                    Բաժանորդագրվելով՝ դուք համաձայնում եք ստանալ մեր նորությունները։
+                </small>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    WORLD<span>PULSE</span><i>.</i>
+                </a>
+
+                <p>
+                    Ձեր պատուհանը դեպի աշխարհ։
+                    Անկախ կարծիքներ և կարևոր պատմություններ
+                    աշխարհի բոլոր անկյուններից։
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Բաժիններ</h4>
+                <a href="#latest">Աշխարհ</a>
+                <a href="#latest">Քաղաքականություն</a>
+                <a href="#latest">Բիզնես</a>
+                <a href="#latest">Տեխնոլոգիա</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Բացահայտեք</h4>
+                <a href="#latest">Գիտություն</a>
+                <a href="#latest">Սպորտ</a>
+                <a href="#latest">Մշակույթ</a>
+                <a href="#newsletter">Նորություններ</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Հետևեք մեզ</h4>
+                <a href="#">Instagram ↗</a>
+                <a href="#">Facebook ↗</a>
+                <a href="#">X / Twitter ↗</a>
+                <a href="#">YouTube ↗</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© 2026 WORLD PULSE։ Բոլոր իրավունքները պաշտպանված են։</span>
+            <span>ՀԱՄԱՇԽԱՐՀԱՅԻՆ ՆՈՐՈՒԹՅՈՒՆՆԵՐ։ ՄԵԿ ԱՇԽԱՐՀ։</span>
+        </div>
+
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Վերադառնալ վերև">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
